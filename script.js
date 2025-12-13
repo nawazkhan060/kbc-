@@ -43,6 +43,11 @@ const questions = [
         question: "According to Sunil ji, what is the formula of a happy married life? 🧪💑",
         options: ["Yes Shobha ✅", "Okay Shobha 👌", "Theek hai Shobha 😌", "U r always right Shobha 👑"],
         answer: "U r always right Shobha"
+    },
+    {
+        question: "Which 'K' series do you like the most? 🇰🤔",
+        options: ["Khana kya banega 🥘", "Kapde kya pehenne hai function mein 👗", "Kinko ghar pe bulana hai 🏘️", "Kedar, Kafi, Khamaj raag ki practise kab karni hai 🎼🎤"],
+        answer: "Kedar, Kafi, Khamaj raag ki practise kab karni hai"
     }
 ];
 
@@ -205,3 +210,4 @@ function setupLifelines() {
 setupLifelines();
 
 showQuestion();
+
